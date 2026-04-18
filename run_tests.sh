@@ -23,6 +23,12 @@ TEST_CLASS="com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest"
 EXPECTED_RESULTS_COUNT=5
 REPORT_DIR="allure-report-last"
 APP_PACKAGE="com.google.samples.apps.nowinandroid.demo.debug"
+TEST_PACKAGE="${APP_PACKAGE}.test"
+TEST_RUNNER="com.google.samples.apps.nowinandroid.core.testing.NiaTestRunner"
+INSTALL_TASKS=(
+    ":app:installDemoDebug"
+    ":app:installDemoDebugAndroidTest"
+)
 DEVICE_ALLURE_CANDIDATES=(
     "/sdcard/allure-results"
     "/storage/emulated/0/Documents/allure-results"
@@ -64,10 +70,23 @@ done
 # На Android 13+ Allure может писать во внутренний storage приложения.
 adb shell run-as "$APP_PACKAGE" rm -rf files/build/allure-results >/dev/null 2>&1 || true
 
-# Run only target instrumentation test class
-echo "🧪 Запускаю только KaspressoNavigationTest..."
-./gradlew :app:connectedDemoDebugAndroidTest \
-  -Pandroid.testInstrumentationRunnerArguments.class="$TEST_CLASS"
+# Build/install target APKs and run only target instrumentation test class.
+echo "📦 Устанавливаю app и androidTest APK..."
+./gradlew "${INSTALL_TASKS[@]}"
+
+echo "🧪 Запускаю только KaspressoNavigationTest через adb instrumentation..."
+INSTRUMENTATION_OUTPUT=$(mktemp)
+TEST_EXIT_CODE=0
+if ! adb shell am instrument -w \
+    -e class "$TEST_CLASS" \
+    "$TEST_PACKAGE/$TEST_RUNNER" | tee "$INSTRUMENTATION_OUTPUT"; then
+    TEST_EXIT_CODE=$?
+fi
+
+if ! grep -q "OK (${EXPECTED_RESULTS_COUNT} tests)" "$INSTRUMENTATION_OUTPUT"; then
+    echo "⚠️ Предупреждение: instrumentation не сообщила об ожидаемом количестве тестов"
+    TEST_EXIT_CODE=1
+fi
 
 # Pull and validate Allure raw results
 echo "📥 Ищу allure-results на устройстве..."
@@ -106,6 +125,13 @@ fi
 # Generate HTML report
 echo "📊 Генерирую HTML-отчёт Allure..."
 allure generate ./allure-results -o "./$REPORT_DIR" --clean
+
+rm -f "$INSTRUMENTATION_OUTPUT"
+
+if [[ "$TEST_EXIT_CODE" -ne 0 ]]; then
+    echo "❌ Инструментальные тесты завершились с ошибкой"
+    exit "$TEST_EXIT_CODE"
+fi
 
 echo ""
 echo "==================================================="
