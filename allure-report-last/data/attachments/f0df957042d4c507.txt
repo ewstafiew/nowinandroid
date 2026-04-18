@@ -1,0 +1,32 @@
+--------- beginning of main
+04-16 20:36:52.363  9762  9798 I KASPRESSO: Logcat buffer may be dumped from 04-16 20:36:52.362
+04-16 20:36:52.455  9762  9798 I KASPRESSO: Starting video recording: Video_KaspressoNavigationTest.mp4
+04-16 20:36:52.456  9762  9798 I KASPRESSO: Waiting for 3000 ms
+04-16 20:36:55.461  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:55.461  9762  9798 I KASPRESSO: BEFORE TEST SECTION
+04-16 20:36:55.461  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:55.461  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:55.461  9762  9798 I KASPRESSO: TEST SECTION
+04-16 20:36:55.461  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:55.464  9762  9798 I KASPRESSO: ___________________________________________________________________________
+04-16 20:36:55.464  9762  9798 I KASPRESSO: TEST STEP: "1. Проверяем что основной экран отображен" in KaspressoNavigationTest
+04-16 20:36:55.650  9762  9798 I KASPRESSO: TEST STEP: "1. Проверяем что основной экран отображен" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 185 millis. 
+04-16 20:36:55.650  9762  9798 I KASPRESSO: ___________________________________________________________________________
+04-16 20:36:56.023  9762  9798 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/KaspressoNavigationTest_step_1.png
+04-16 20:36:56.023  9762  9798 I KASPRESSO: ___________________________________________________________________________
+04-16 20:36:56.023  9762  9798 I KASPRESSO: TEST STEP: "2. Проверяем что навигация видна" in KaspressoNavigationTest
+04-16 20:36:56.077  9762  9798 I KASPRESSO: TEST STEP: "2. Проверяем что навигация видна" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 54 millis. 
+04-16 20:36:56.077  9762  9798 I KASPRESSO: ___________________________________________________________________________
+04-16 20:36:56.342  9762  9798 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/KaspressoNavigationTest_step_2.png
+04-16 20:36:56.342  9762  9798 I KASPRESSO: ___________________________________________________________________________
+04-16 20:36:56.342  9762  9798 I KASPRESSO: TEST STEP: "3. Проверяем что TopAppBar видна" in KaspressoNavigationTest
+04-16 20:36:56.377  9762  9798 I KASPRESSO: TEST STEP: "3. Проверяем что TopAppBar видна" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 35 millis. 
+04-16 20:36:56.377  9762  9798 I KASPRESSO: ___________________________________________________________________________
+04-16 20:36:56.657  9762  9798 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/KaspressoNavigationTest_step_3.png
+04-16 20:36:56.657  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:56.657  9762  9798 I KASPRESSO: AFTER TEST SECTION
+04-16 20:36:56.657  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:56.657  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:56.657  9762  9798 I KASPRESSO: TEST PASSED
+04-16 20:36:56.657  9762  9798 I KASPRESSO: ---------------------------------------------------------------------------
+04-16 20:36:56.719  9762  9798 I KASPRESSO: Dump logcat buffer to /storage/emulated/0/Documents/logcat/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/TestLogcat.txt: logcat -b default -d -t "04-16 20:36:52.362" -s "KASPRESSO","KASPRESSO_TEST"
