@@ -134,6 +134,9 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test)
     androidTestImplementation(libs.hilt.android.testing)
     androidTestImplementation(libs.kotlin.test)
+    androidTestImplementation(libs.kakao)
+    androidTestImplementation(libs.bundles.test.kaspresso)
+    androidTestImplementation("io.qameta.allure:allure-kotlin-android:2.4.0")
 
     baselineProfile(projects.benchmarks)
 }

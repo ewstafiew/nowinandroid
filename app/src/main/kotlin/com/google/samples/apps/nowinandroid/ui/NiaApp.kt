@@ -181,7 +181,7 @@ internal fun NiaApp(
                     },
                     label = { Text(stringResource(navItem.iconTextId)) },
                     modifier = Modifier
-                        .testTag("NiaNavItem")
+                        .testTag("NiaNavItem_${navKey.javaClass.simpleName}")
                         .then(if (hasUnread) Modifier.notificationDot() else Modifier),
                 )
             }
@@ -189,20 +189,24 @@ internal fun NiaApp(
         windowAdaptiveInfo = windowAdaptiveInfo,
     ) {
         Scaffold(
-            modifier = modifier.semantics {
-                testTagsAsResourceId = true
-            },
+            modifier = modifier
+                .semantics {
+                    testTagsAsResourceId = true
+                }
+                .testTag("MainScaffold"),
             containerColor = Color.Transparent,
             contentColor = MaterialTheme.colorScheme.onBackground,
             contentWindowInsets = WindowInsets(0, 0, 0, 0),
             snackbarHost = {
                 SnackbarHost(
                     snackbarHostState,
-                    modifier = Modifier.windowInsetsPadding(
-                        WindowInsets.safeDrawing.exclude(
-                            WindowInsets.ime,
+                    modifier = Modifier
+                        .testTag("SnackbarHost")
+                        .windowInsetsPadding(
+                            WindowInsets.safeDrawing.exclude(
+                                WindowInsets.ime,
+                            ),
                         ),
-                    ),
                 )
             },
         ) { padding ->
@@ -227,6 +231,7 @@ internal fun NiaApp(
                         ?: error("Top level nav item not found for ${appState.navigationState.currentTopLevelKey}")
 
                     NiaTopAppBar(
+                        modifier = Modifier.testTag("TopAppBar"),
                         titleRes = destination.titleTextId,
                         navigationIcon = NiaIcons.Search,
                         navigationIconContentDescription = stringResource(

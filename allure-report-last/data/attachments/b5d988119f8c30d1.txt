@@ -1,0 +1,48 @@
+--------- beginning of main
+04-18 16:38:22.125 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:22.126 20808 20845 I KASPRESSO: Logcat buffer may be dumped from 04-18 16:38:22.125
+04-18 16:38:22.144 20808 20845 I KASPRESSO: Starting video recording: Video_KaspressoNavigationTest.mp4
+04-18 16:38:22.144 20808 20845 I KASPRESSO: Waiting for 3000 ms
+04-18 16:38:25.145 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:25.145 20808 20845 I KASPRESSO: BEFORE TEST SECTION
+04-18 16:38:25.145 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:25.145 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:25.145 20808 20845 I KASPRESSO: TEST SECTION
+04-18 16:38:25.145 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:25.147 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.147 20808 20845 I KASPRESSO: TEST STEP: "1. Проверяем что мы на главном экране" in KaspressoNavigationTest
+04-18 16:38:25.241 20808 20845 I KASPRESSO: TEST STEP: "1. Проверяем что мы на главном экране" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 94 millis. 
+04-18 16:38:25.241 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.395 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/KaspressoNavigationTest_step_1.png
+04-18 16:38:25.395 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.395 20808 20845 I KASPRESSO: TEST STEP: "2. Кликаем на вкладку Interests" in KaspressoNavigationTest
+04-18 16:38:25.410 20808 20845 I KASPRESSO: TEST STEP: "2. Кликаем на вкладку Interests" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 15 millis. 
+04-18 16:38:25.410 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.590 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/KaspressoNavigationTest_step_2.png
+04-18 16:38:25.590 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.590 20808 20845 I KASPRESSO: TEST STEP: "3. Проверяем что экран Interests загрузился" in KaspressoNavigationTest
+04-18 16:38:25.708 20808 20845 I KASPRESSO: TEST STEP: "3. Проверяем что экран Interests загрузился" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 118 millis. 
+04-18 16:38:25.708 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.796 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/KaspressoNavigationTest_step_3.png
+04-18 16:38:25.796 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.796 20808 20845 I KASPRESSO: TEST STEP: "4. Проверяем что грид с темами видна" in KaspressoNavigationTest
+04-18 16:38:25.807 20808 20845 I KASPRESSO: TEST STEP: "4. Проверяем что грид с темами видна" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 11 millis. 
+04-18 16:38:25.807 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.898 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/KaspressoNavigationTest_step_4.png
+04-18 16:38:25.898 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:25.898 20808 20845 I KASPRESSO: TEST STEP: "5. Возвращаемся на главный экран" in KaspressoNavigationTest
+04-18 16:38:25.910 20808 20845 I KASPRESSO: TEST STEP: "5. Возвращаемся на главный экран" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 12 millis. 
+04-18 16:38:25.910 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:26.046 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/KaspressoNavigationTest_step_5.png
+04-18 16:38:26.046 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:26.046 20808 20845 I KASPRESSO: TEST STEP: "6. Проверяем что вернулись" in KaspressoNavigationTest
+04-18 16:38:26.141 20808 20845 I KASPRESSO: TEST STEP: "6. Проверяем что вернулись" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 95 millis. 
+04-18 16:38:26.141 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:26.274 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/KaspressoNavigationTest_step_6.png
+04-18 16:38:26.274 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:26.274 20808 20845 I KASPRESSO: AFTER TEST SECTION
+04-18 16:38:26.274 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:26.274 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:26.274 20808 20845 I KASPRESSO: TEST PASSED
+04-18 16:38:26.274 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:26.283 20808 20845 I KASPRESSO: Dump logcat buffer to /storage/emulated/0/Documents/logcat/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testInterestsScreenNavigation/TestLogcat.txt: logcat -b default -d -t "04-18 16:38:22.125" -s "KASPRESSO","KASPRESSO_TEST"

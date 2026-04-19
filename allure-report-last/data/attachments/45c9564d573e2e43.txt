@@ -1,0 +1,33 @@
+--------- beginning of main
+04-18 16:38:16.276 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:16.276 20808 20845 I KASPRESSO: Logcat buffer may be dumped from 04-18 16:38:16.276
+04-18 16:38:16.295 20808 20845 I KASPRESSO: Starting video recording: Video_KaspressoNavigationTest.mp4
+04-18 16:38:16.295 20808 20845 I KASPRESSO: Waiting for 3000 ms
+04-18 16:38:19.297 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.297 20808 20845 I KASPRESSO: BEFORE TEST SECTION
+04-18 16:38:19.297 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.297 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.297 20808 20845 I KASPRESSO: TEST SECTION
+04-18 16:38:19.297 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.298 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:19.298 20808 20845 I KASPRESSO: TEST STEP: "1. Проверяем что основной экран отображен" in KaspressoNavigationTest
+04-18 16:38:19.391 20808 20845 I KASPRESSO: TEST STEP: "1. Проверяем что основной экран отображен" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 93 millis. 
+04-18 16:38:19.391 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:19.537 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/KaspressoNavigationTest_step_1.png
+04-18 16:38:19.537 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:19.537 20808 20845 I KASPRESSO: TEST STEP: "2. Проверяем что навигация видна" in KaspressoNavigationTest
+04-18 16:38:19.574 20808 20845 I KASPRESSO: TEST STEP: "2. Проверяем что навигация видна" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 37 millis. 
+04-18 16:38:19.574 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:19.703 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/KaspressoNavigationTest_step_2.png
+04-18 16:38:19.703 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:19.703 20808 20845 I KASPRESSO: TEST STEP: "3. Проверяем что TopAppBar видна" in KaspressoNavigationTest
+04-18 16:38:19.708 20808 20845 I KASPRESSO: TEST STEP: "3. Проверяем что TopAppBar видна" in KaspressoNavigationTest SUCCEED. It took 0 minutes, 0 seconds and 4 millis. 
+04-18 16:38:19.708 20808 20845 I KASPRESSO: ___________________________________________________________________________
+04-18 16:38:19.837 20808 20845 I KASPRESSO: Screenshot saved to /storage/emulated/0/Documents/screenshots/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/KaspressoNavigationTest_step_3.png
+04-18 16:38:19.837 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.837 20808 20845 I KASPRESSO: AFTER TEST SECTION
+04-18 16:38:19.837 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.837 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.837 20808 20845 I KASPRESSO: TEST PASSED
+04-18 16:38:19.837 20808 20845 I KASPRESSO: ---------------------------------------------------------------------------
+04-18 16:38:19.844 20808 20845 I KASPRESSO: Dump logcat buffer to /storage/emulated/0/Documents/logcat/com.google.samples.apps.nowinandroid.ui.KaspressoNavigationTest/testMainScreenDisplayed/TestLogcat.txt: logcat -b default -d -t "04-18 16:38:16.276" -s "KASPRESSO","KASPRESSO_TEST"
